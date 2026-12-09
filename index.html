@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智慧回收指南 | Recycle Guide</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>♻️ 智慧回收指南</h1>
+        <p>讓垃圾分類變得簡單！</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>你想丟什麼垃圾？</h2>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="輸入物品名稱，例如：寶特瓶"
+            >
+            <button onclick="searchWaste()">搜尋</button>
+        </section>
+
+        <section id="result">
+            <h2>回收分類結果</h2>
+            <p>請輸入物品名稱開始搜尋。</p>
+        </section>
+
+        <section class="quiz-section">
+            <h2>垃圾分類小測驗</h2>
+            <p>準備好測試你的回收知識了嗎？</p>
+            <button onclick="startQuiz()">開始測驗</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Recycle Guide © 2026</p>
+    </footer>
+
+    <script src="js/search.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
