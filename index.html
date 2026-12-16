@@ -4,45 +4,145 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>智慧回收指南 | Recycle Guide</title>
+    <meta name="description" content="智慧回收指南，讓垃圾分類變得簡單又環保。">
+    <title>Recycle Guide | 智慧回收指南</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/search.js" defer></script>
+    <script src="js/quiz.js" defer></script>
 </head>
+
 <body>
 
-    <header>
-        <h1>♻️ 智慧回收指南</h1>
-        <p>讓垃圾分類變得簡單！</p>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">♻ Recycle Guide</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">首頁</a></li>
+                <li><a href="#search">垃圾搜尋</a></li>
+                <li><a href="#classification">垃圾分類</a></li>
+                <li><a href="#quiz">環保測驗</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
-        <section class="search-section">
-            <h2>你想丟什麼垃圾？</h2>
-            <input
-                type="text"
-                id="searchInput"
-                placeholder="輸入物品名稱，例如：寶特瓶"
-            >
-            <button onclick="searchWaste()">搜尋</button>
+
+        <!-- Home -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="hero-subtitle">GO GREEN, SAVE THE EARTH</p>
+
+                <h1>讓回收變簡單，<br>讓地球更美好！</h1>
+
+                <p>
+                    透過智慧回收指南，學習正確的垃圾分類，
+                    一起為地球創造更美好的未來。
+                </p>
+
+                <a href="#search" class="btn">開始探索</a>
+            </div>
         </section>
 
-        <section id="result">
-            <h2>回收分類結果</h2>
-            <p>請輸入物品名稱開始搜尋。</p>
+        <!-- Search -->
+        <section id="search" class="section">
+            <div class="section-title">
+                <p>SEARCH</p>
+                <h2>🔍 垃圾搜尋</h2>
+                <p>不知道垃圾應該怎麼分類嗎？搜尋看看吧！</p>
+            </div>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="輸入物品名稱，例如：寶特瓶"
+                >
+
+                <button id="searchBtn" type="button">
+                    搜尋
+                </button>
+            </div>
+
+            <div id="searchResult" class="search-result">
+                <p>請輸入物品名稱，查詢正確的回收方式。</p>
+            </div>
         </section>
 
-        <section class="quiz-section">
-            <h2>垃圾分類小測驗</h2>
-            <p>準備好測試你的回收知識了嗎？</p>
-            <button onclick="startQuiz()">開始測驗</button>
+        <!-- Classification -->
+        <section id="classification" class="section">
+            <div class="section-title">
+                <p>CLASSIFICATION</p>
+                <h2>🌱 垃圾分類指南</h2>
+                <p>認識不同種類的垃圾，學習正確分類。</p>
+            </div>
+
+            <div class="category-container">
+
+                <div class="category-card">
+                    <div class="category-icon">♻️</div>
+                    <h3>資源回收</h3>
+                    <p>寶特瓶、紙類、鐵鋁罐等。</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🍎</div>
+                    <h3>廚餘</h3>
+                    <p>果皮、菜葉、剩餘食物等。</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🗑️</div>
+                    <h3>一般垃圾</h3>
+                    <p>無法回收的一般廢棄物。</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">⚠️</div>
+                    <h3>特殊垃圾</h3>
+                    <p>電池、燈管等特殊廢棄物。</p>
+                </div>
+
+            </div>
         </section>
+
+        <!-- Quiz -->
+        <section id="quiz" class="section quiz-section">
+            <div class="section-title">
+                <p>ENVIRONMENTAL QUIZ</p>
+                <h2>🧠 環保知識測驗</h2>
+                <p>測試你的垃圾分類知識，看看你有多了解環保！</p>
+            </div>
+
+            <div class="quiz-container">
+                <div id="quizQuestion">
+                    <h3>準備好挑戰環保知識了嗎？</h3>
+                    <p>透過小測驗，學習更多垃圾分類知識。</p>
+                </div>
+
+                <div id="quizOptions"></div>
+
+                <div id="quizResult"></div>
+
+                <button id="startQuizBtn" type="button">
+                    開始測驗
+                </button>
+            </div>
+        </section>
+
     </main>
 
-    <footer>
-        <p>Recycle Guide © 2026</p>
+    <!-- Footer -->
+    <footer class="footer">
+        <h3>♻ Recycle Guide</h3>
+        <p>小小的回收行動，創造大大的改變。</p>
+        <p>© 2026 Recycle Guide. All Rights Reserved.</p>
     </footer>
 
-    <script src="js/search.js"></script>
-    <script src="js/quiz.js"></script>
-    <script src="js/main.js"></script>
 </body>
 </html>
