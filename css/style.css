@@ -1,0 +1,337 @@
+
+/* ===== Re:EARTH 可愛手繪風首頁 ===== */
+
+.landing-page {
+    background: #FDFAE0;
+    color: #596443;
+    padding: 0 7%;
+    overflow: hidden;
+    font-family: "Noto Sans TC", sans-serif;
+}
+
+/* 導覽列 */
+.landing-nav {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px dashed #CCD5AE;
+}
+
+.nav-logo {
+    color: #596443;
+    font-size: 23px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #68764C;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #949F6E;
+}
+
+/* 主視覺 */
+.cute-hero {
+    position: relative;
+    text-align: center;
+    padding: 65px 15px 45px;
+    background: #E9EDCA;
+    border-radius: 35px;
+    margin: 35px 0 65px;
+    border: 3px solid #CCD5AE;
+}
+
+.cute-subtitle {
+    color: #949F6E;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.cute-hero h1 {
+    color: #596443;
+    font-size: clamp(28px, 4vw, 43px);
+    line-height: 1.6;
+    margin: 20px 0;
+    font-weight: 900;
+}
+
+.cute-description {
+    color: #737D57;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.cute-logo {
+    display: block;
+    width: 85%;
+    max-width: 650px;
+    height: auto;
+    margin: 30px auto 20px;
+    border-radius: 20px;
+}
+
+.cute-button {
+    display: inline-block;
+    background: #949F6E;
+    color: #FDFAE0;
+    text-decoration: none;
+    padding: 14px 35px;
+    border-radius: 40px;
+    font-weight: bold;
+    border: 3px solid #7E8A5B;
+    box-shadow: 0 5px 0 #7E8A5B;
+    transition: 0.2s;
+}
+
+.cute-button:hover {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #7E8A5B;
+}
+
+.doodle {
+    position: absolute;
+    font-size: 38px;
+}
+
+.cloud {
+    top: 20px;
+    left: 7%;
+}
+
+.leaf {
+    right: 8%;
+    bottom: 25px;
+}
+
+.cute-decoration {
+    margin-top: 35px;
+    font-size: 23px;
+}
+
+/* 功能標題 */
+.cute-section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.cute-section-title p {
+    color: #949F6E;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.cute-section-title h2 {
+    font-size: 29px;
+    color: #596443;
+    margin: 10px 0;
+}
+
+.cute-section-title span {
+    color: #7A805F;
+    font-size: 14px;
+}
+
+/* 功能卡片 */
+.cute-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding-bottom: 65px;
+}
+
+.cute-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 245px;
+    padding: 27px;
+    border-radius: 28px;
+    color: #596443;
+    text-decoration: none;
+    border: 2px solid rgba(100, 110, 70, 0.15);
+    transition: 0.25s;
+}
+
+.green-card {
+    background: #CCD5AE;
+}
+
+.yellow-card {
+    background: #FAEDCD;
+}
+
+.pink-card {
+    background: #E9EDCA;
+}
+
+.cute-card:hover {
+    transform: translateY(-8px) rotate(-1deg);
+    box-shadow: 0 10px 20px rgba(80, 90, 55, 0.12);
+}
+
+.cute-card-icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.cute-card-number {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    color: #7C865E;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.cute-card h3 {
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.cute-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    flex: 1;
+}
+
+.cute-card-link {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* 頁尾 */
+.cute-footer {
+    border-top: 2px dashed #CCD5AE;
+    text-align: center;
+    padding: 25px 0;
+    color: #7A805F;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* 手機版 */
+@media (max-width: 750px) {
+
+    .landing-page {
+        padding: 0 5%;
+    }
+
+    .landing-nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cute-hero {
+        padding: 50px 15px 35px;
+        margin: 25px 0 45px;
+    }
+
+    .cute-logo {
+        width: 100%;
+    }
+
+    .cute-features {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .cute-card {
+        min-height: 210px;
+    }
+
+    .cute-section-title h2 {
+        font-size: 25px;
+    }
+}
+
+
+/* ===== 網站整體色彩 ===== */
+:root {
+  --main-green: #949F6E;
+  --light-green: #CCD5AE;
+  --pale-green: #E9EDCA;
+  --cream: #FDFAE0;
+  --beige: #FAEDCD;
+}
+
+/* ===== 網頁基本設定 ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", sans-serif;
+  background-color: var(--cream);
+  color: #4F563D;
+}
+
+/* ===== 垃圾分類區域 ===== */
+.classification {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  text-align: center;
+}
+
+.classification h1 {
+  color: var(--main-green);
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.classification p {
+  line-height: 1.8;
+}
+
+/* ===== 三種分類卡片 ===== */
+.category-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 36px;
+}
+
+.category-card {
+  padding: 28px 16px;
+  border-radius: 18px;
+  background-color: var(--pale-green);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-card h2 {
+  color: var(--main-green);
+}
+
+/* ===== 手機版排版 ===== */
+@media (max-width: 600px) {
+  .category-list {
+    grid-template-columns: 1fr;
+  }
+}
