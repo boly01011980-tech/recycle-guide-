@@ -14,6 +14,9 @@
 </head>
 
 <body>
+  <script>
+    self.FIREBASE_APPCHECK_DEBUG_TOKEN = true;
+</script>
 
     <!-- ==================== 首頁 ==================== -->
     <section class="landing-page" id="home">
@@ -23,7 +26,7 @@
 
         <div class="nav-links">
             <a href="#classification">分類指南</a>
-            <a href="#searchInput">智慧搜尋</a>
+            <a href="#search-section">智慧搜尋</a>
             <a href="#quiz">小測驗</a>
         </div>
         <div class="lang-switcher">
@@ -52,10 +55,10 @@
             </p>
 
             <img
-                src="images/1216-no-bg.png"
-                alt="Re:EARTH 手繪 LOGO"
-                class="cute-logo"
-            >
+    src="images/1216.jpg"
+    alt="Re:EARTH 手繪 LOGO"
+    class="cute-logo"
+>
 
             <a href="#classification" class="cute-button">
                 出發探索！ →
@@ -83,15 +86,32 @@
                 <span class="cute-card-link">進去看看 →</span>
             </a>
 
-            <a href="#searchInput" class="cute-card yellow-card">
-                <span class="cute-card-icon">🔎</span>
-                <span class="cute-card-number">02</span>
-                <h3>回收尋寶屋</h3>
-                <p>找找看手上的物品應該怎麼分類。</p>
-                <span class="cute-card-link">開始尋寶 →</span>
-            </a>
+            <div class="cute-card yellow-card" id="openSearch">
+    <span class="cute-card-icon">🔎</span>
+    <span class="cute-card-number">02</span>
 
-            <a href="quiz.html"cute-card pink-card">
+    <h3>回收尋寶屋</h3>
+    <p>找找看手上的物品應該怎麼分類。</p>
+
+    <button type="button" class="cute-card-link" id="toggleSearch">
+        開始尋寶 →
+    </button>
+
+    <div id="miniSearch" hidden>
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="例如：寶特瓶、紙杯、電池..."
+        >
+
+        <button type="button" id="searchBtn">
+            開始搜尋 ✨
+        </button>
+
+        <div id="searchResult"></div>
+    </div>
+</div>
+            <a href="quiz.html" class="cute-card pink-card">
                 <span class="cute-card-icon">🎮</span>
                 <span class="cute-card-number">03</span>
                 <h3>環保知識挑戰站</h3>
@@ -206,12 +226,27 @@
     </section>
     <!-- ==================== 垃圾分類指南結束 ==================== -->
 
+<!-- ==================== 智慧搜尋 ==================== -->
+<section class="smart-search" id="search-section">
 
-    <!-- ==================== 智慧搜尋 ==================== -->
+    <h1>🔎 回收尋寶屋</h1>
 
-    <!-- 把組員原本的智慧搜尋 HTML 放在這裡 -->
-    <!-- 請確認搜尋輸入框的 id 是 searchInput -->
+    <p>輸入物品名稱，讓 Gemini AI 幫你找到正確的分類方式！</p>
 
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="例如：寶特瓶、紙杯、電池..."
+        >
+
+        <button type="button" id="searchBtn">
+            開始搜尋 ✨
+        </button>
+    </div>
+<div id="searchResult"></div>
+    </section>
+    
 
     <!-- ==================== 小測驗 ==================== -->
 
@@ -222,7 +257,7 @@
     <!-- ==================== JavaScript ==================== -->
 
     <script src="js/main.js"></script>
-    <script src="js/search.js"></script>
+   <script type="module" src="js/search.js"></script>
     <script src="js/quiz.js"></script>
     <script src="js/language.js"></script>
 

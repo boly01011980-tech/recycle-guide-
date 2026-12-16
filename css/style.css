@@ -335,3 +335,158 @@ body {
     grid-template-columns: 1fr;
   }
 }
+.smart-search {
+  display: none;          /* mặc định ẩn */
+}
+
+.smart-search.show {
+  display: block;         /* hiện khi có class "show" */
+}
+/* ===== Gemini AI 搜尋結果 ===== */
+#searchResult {
+    display: none;
+    width: 100%;
+    max-width: 800px;
+    margin: 15px auto 0;
+    padding: 20px;
+    background: #E9EDCA;
+    border: 2px solid #CCD5AE;
+    border-radius: 16px;
+    box-sizing: border-box;
+    color: #596044;
+    line-height: 1.8;
+    text-align: left;
+    white-space: normal;
+}
+
+/* Có kết quả mới hiện khung */
+#searchResult:not(:empty) {
+    display: block;
+}
+/* ===== 回收尋寶屋：展開搜尋框 ===== */
+
+#miniSearch {
+    margin-top: 18px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.55);
+    border: 1px solid #CCD5AE;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#miniSearch[hidden] {
+    display: none;
+}
+
+#searchInput {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 15px;
+    border: 1.5px solid #CCD5AE;
+    border-radius: 12px;
+    background: #FDFAE0;
+    color: #596044;
+    font-size: 15px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #949F6E;
+    box-shadow: 0 0 0 3px rgba(148, 159, 110, 0.15);
+}
+
+#searchBtn {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 12px;
+    background: #949F6E;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#searchBtn:hover {
+    background: #78845A;
+    transform: translateY(-2px);
+}
+
+#toggleSearch {
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    font: inherit;
+    color: #596044;
+    background: transparent;
+    font-weight: bold;
+    padding: 8px 0;
+}
+
+#searchResult {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 8px;
+}
+/* ===== 垃圾分類小教室 ===== */
+
+.cute-card.green-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    background: #CCD5AE;
+    border: 2px solid #BEC9A1;
+    border-radius: 55px;
+
+    padding: 65px 55px;
+    min-height: 420px;
+
+    color: #596044;
+    text-decoration: none;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.cute-card.green-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(89, 96, 68, 0.12);
+}
+
+.cute-card.green-card .cute-card-icon {
+    font-size: 55px;
+    margin-bottom: 55px;
+}
+
+.cute-card.green-card .cute-card-number {
+    position: absolute;
+    top: 55px;
+    right: 55px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #78845A;
+}
+
+.cute-card.green-card h3 {
+    font-size: 34px;
+    margin: 0 0 45px;
+    color: #596044;
+}
+
+.cute-card.green-card p {
+    font-size: 23px;
+    margin: 0 0 80px;
+    line-height: 1.7;
+}
+
+.cute-card.green-card .cute-card-link {
+    font-size: 23px;
+    font-weight: bold;
+    color: #596044;
+    margin-top: auto;
+}
