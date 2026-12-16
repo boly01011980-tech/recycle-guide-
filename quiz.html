@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>環保知識挑戰站｜智慧回收指南</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 60px;
+      background-color: #f8f6f0;
+      color: #2f3a32;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+
+    .quiz-wrapper {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* 頂部導覽列 */
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .back-btn {
+      text-decoration: none;
+      color: #2f3a32;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background-color: #efeae0;
+      border: 1px solid #d8d1c3;
+      transition: background-color 0.2s;
+    }
+
+    .back-btn:hover {
+      background-color: #e2dad0;
+    }
+
+    .pool-badge {
+      font-size: 13px;
+      font-weight: 700;
+      color: #3b5241;
+      background-color: #e5ead7;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid #c7d1b6;
+    }
+
+    /* 標題與進度條區塊 */
+    .quiz-banner {
+      background-color: #e5ead7;
+      border: 1px solid #c7d1b6;
+      border-radius: 22px;
+      padding: 22px 24px;
+      margin-bottom: 20px;
+    }
+
+    .quiz-banner h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: #263329;
+    }
+
+    .quiz-banner p {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: #4a574d;
+    }
+
+    .progress-info {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 700;
+      color: #2f4535;
+      margin-bottom: 8px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background-color: #cfd8be;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 10%;
+      background-color: #3b5e47;
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    /* 單題選擇題卡片 */
+    .question-card {
+      background-color: #ffffff;
+      border: 1px solid #e2dcd0;
+      border-radius: 24px;
+      padding: 28px 24px;
+      box-shadow: 0 6px 20px rgba(47, 58, 50, 0.05);
+    }
+
+    .question-title {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.5;
+      margin: 0 0 22px;
+      color: #222c25;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* 選擇題大按鈕 */
+    .choice-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 15px 18px;
+      font-size: 16px;
+      font-weight: 600;
+      font-family: inherit;
+      color: #2f3a32;
+      background-color: #faf8f3;
+      border: 2px solid #e3ddd1;
+      border-radius: 16px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.18s ease;
+    }
+
+    .choice-btn:hover:not(:disabled) {
+      background-color: #eef3e4;
+      border-color: #9eb388;
+      transform: translateY(-1px);
+    }
+
+    .choice-btn:disabled {
+      cursor: default;
+    }
+
+    .choice-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .choice-letter {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background-color: #e8e3d8;
+      color: #3b463e;
+      font-size: 14px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* 答對與答錯狀態 */
+    .choice-btn.correct {
+      background-color: #e6f6ea;
+      border-color: #38a169;
+      color: #1c5c38;
+    }
+
+    .choice-btn.correct .choice-letter {
+      background-color: #38a169;
+      color: #ffffff;
+    }
+
+    .choice-btn.wrong {
+      background-color: #fdeaea;
+      border-color: #e05252;
+      color: #8c2323;
+    }
+
+    .choice-btn.wrong .choice-letter {
+      background-color: #e05252;
+      color: #ffffff;
+    }
+
+    .status-tag {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    /* 即時解析框 */
+    .feedback-box {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background-color: #f4f6ee;
+      border-left: 5px solid #3b5e47;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #344238;
+      display: none;
+    }
+
+    .next-area {
+      margin-top: 22px;
+      text-align: right;
+    }
+
+    .action-btn {
+      padding: 12px 26px;
+      font-size: 16px;
+      font-weight: 700;
+      font-family: inherit;
+      color: #ffffff;
+      background-color: #3b5e47;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.2s, transform 0.15s;
+    }
+
+    .action-btn:hover {
+      background-color: #2b4735;
+      transform: translateY(-1px);
+    }
+
+    /* 結算畫面 */
+    .result-card {
+      display: none;
+      background-color: #ffffff;
+      border: 1px solid #e2dcd0;
+      border-radius: 24px;
+      padding: 36px 24px;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(47, 58, 50, 0.05);
+    }
+
+    .result-rank {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background-color: #e5ead7;
+      color: #2d4937;
+      font-weight: 700;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    .result-score {
+      font-size: 48px;
+      font-weight: 800;
+      color: #2f4535;
+      margin: 8px 0;
+    }
+
+    .result-detail {
+      font-size: 16px;
+      color: #556158;
+      margin-bottom: 26px;
+      line-height: 1.6;
+    }
+
+    .result-btns {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .secondary-btn {
+      padding: 12px 24px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      color: #3d3326;
+      background-color: #efe3d3;
+      border: 1px solid #d6c5ae;
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body>
+  <main class="quiz-wrapper">
+    <div class="top-nav">
+      <a href="index.html" class="back-btn">← 返回首頁</a>
+      <span class="pool-badge">題庫 50 題・隨機出題</span>
+    </div>
+
+    <header class="quiz-banner">
+      <h1>🎮 環保知識挑戰站</h1>
+      <p>點擊下方選項按鈕作答，系統會立刻告訴你對錯與正確分類原因！</p>
+      <div class="progress-info">
+        <span id="progress-text">第 1 / 10 題</span>
+        <span id="score-live">目前答對：0 題</span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+    </header>
+
+    <!-- 單題選擇題卡片 -->
+    <section id="quiz-game-box" class="question-card">
+      <h2 id="question-text" class="question-title">題目載入中...</h2>
+      <div id="options-container" class="options-list"></div>
+      <div id="feedback-box" class="feedback-box"></div>
+      <div class="next-area">
+        <button type="button" id="next-btn" class="action-btn" style="display: none;">下一題 →</button>
+      </div>
+    </section>
+
+    <!-- 最終成績結算卡片 -->
+    <section id="quiz-result" class="result-card"></section>
+  </main>
+
+  <script src="js/quiz.js"></script>
+</body>
+</html>
