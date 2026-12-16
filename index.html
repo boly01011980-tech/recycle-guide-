@@ -1,148 +1,94 @@
 
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="智慧回收指南，讓垃圾分類變得簡單又環保。">
-    <title>Recycle Guide | 智慧回收指南</title>
+<!-- ===== 垃圾分類介紹區 ===== -->
+<section class="classification" id="classification">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
+  <h1>垃圾分類指南</h1>
 
-    <!-- JavaScript -->
-    <script src="js/search.js" defer></script>
-    <script src="js/quiz.js" defer></script>
-</head>
+  <p>
+    讓垃圾找到對的家，從日常的小習慣開始。
+    一起認識分類，讓資源能夠循環再利用。
+  </p>
 
-<body>
+  <div class="category-list">
 
-    <!-- Navigation -->
-    <header class="header">
-        <nav class="navbar">
-            <a href="#home" class="logo">♻ Recycle Guide</a>
+    <!-- 一般垃圾 -->
+    <details class="category-card">
+      <summary>
+        <span class="category-icon">🗑️</span>
+        <h2>一般垃圾</h2>
+        <p>認識不能回收的日常廢棄物</p>
+        <span class="more">點擊查看 ↓</span>
+      </summary>
 
-            <ul class="nav-links">
-                <li><a href="#home">首頁</a></li>
-                <li><a href="#search">垃圾搜尋</a></li>
-                <li><a href="#classification">垃圾分類</a></li>
-                <li><a href="#quiz">環保測驗</a></li>
-            </ul>
-        </nav>
-    </header>
+      <div class="category-content">
+        <h3>什麼是一般垃圾？</h3>
+        <p>無法透過一般資源回收或廚餘管道處理的日常廢棄物。</p>
 
-    <main>
+        <h3>常見物品</h3>
+        <ul>
+          <li>使用過的衛生紙</li>
+          <li>口罩</li>
+          <li>髒污且無法清潔的塑膠袋</li>
+          <li>免洗筷</li>
+        </ul>
 
-        <!-- Home -->
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <p class="hero-subtitle">GO GREEN, SAVE THE EARTH</p>
+        <h3>丟棄小提醒</h3>
+        <p>尖銳物品要妥善包裝，並依照所在地垃圾清運規定丟棄。</p>
+      </div>
+    </details>
 
-                <h1>讓回收變簡單，<br>讓地球更美好！</h1>
+    <!-- 資源回收 -->
+    <details class="category-card">
+      <summary>
+        <span class="category-icon">♻️</span>
+        <h2>資源回收</h2>
+        <p>讓可利用的資源重新獲得價值</p>
+        <span class="more">點擊查看 ↓</span>
+      </summary>
 
-                <p>
-                    透過智慧回收指南，學習正確的垃圾分類，
-                    一起為地球創造更美好的未來。
-                </p>
+      <div class="category-content">
+        <h3>什麼是資源回收？</h3>
+        <p>將具有再利用價值的物品分類回收，讓資源重新製成其他產品。</p>
 
-                <a href="#search" class="btn">開始探索</a>
-            </div>
-        </section>
+        <h3>常見物品</h3>
+        <ul>
+          <li>紙類：紙箱、乾淨紙張</li>
+          <li>塑膠類：符合回收規定的塑膠容器</li>
+          <li>金屬類：鐵罐、鋁罐</li>
+          <li>玻璃類：玻璃容器</li>
+          <li>其他：乾電池、廢燈管、電子產品</li>
+        </ul>
 
-        <!-- Search -->
-        <section id="search" class="section">
-            <div class="section-title">
-                <p>SEARCH</p>
-                <h2>🔍 垃圾搜尋</h2>
-                <p>不知道垃圾應該怎麼分類嗎？搜尋看看吧！</p>
-            </div>
+        <h3>回收小提醒</h3>
+        <p>倒空容器、清除殘渣，紙類盡量保持乾燥。電池及燈管要另外分類。</p>
+      </div>
+    </details>
 
-            <div class="search-box">
-                <input
-                    type="text"
-                    id="searchInput"
-                    placeholder="輸入物品名稱，例如：寶特瓶"
-                >
+    <!-- 廚餘 -->
+    <details class="category-card">
+      <summary>
+        <span class="category-icon">🥬</span>
+        <h2>廚餘</h2>
+        <p>讓食物剩餘物也能妥善處理</p>
+        <span class="more">點擊查看 ↓</span>
+      </summary>
 
-                <button id="searchBtn" type="button">
-                    搜尋
-                </button>
-            </div>
+      <div class="category-content">
+        <h3>什麼是廚餘？</h3>
+        <p>烹調或飲食過程中產生的食物及其殘渣。</p>
 
-            <div id="searchResult" class="search-result">
-                <p>請輸入物品名稱，查詢正確的回收方式。</p>
-            </div>
-        </section>
+        <h3>常見物品</h3>
+        <ul>
+          <li>菜葉、果皮</li>
+          <li>剩飯、剩菜</li>
+          <li>茶葉渣、咖啡渣</li>
+          <li>食物殘渣</li>
+        </ul>
 
-        <!-- Classification -->
-        <section id="classification" class="section">
-            <div class="section-title">
-                <p>CLASSIFICATION</p>
-                <h2>🌱 垃圾分類指南</h2>
-                <p>認識不同種類的垃圾，學習正確分類。</p>
-            </div>
+        <h3>處理小提醒</h3>
+        <p>先瀝乾水分，並依照所在地規定投入指定廚餘回收桶。</p>
+      </div>
+    </details>
 
-            <div class="category-container">
-
-                <div class="category-card">
-                    <div class="category-icon">♻️</div>
-                    <h3>資源回收</h3>
-                    <p>寶特瓶、紙類、鐵鋁罐等。</p>
-                </div>
-
-                <div class="category-card">
-                    <div class="category-icon">🍎</div>
-                    <h3>廚餘</h3>
-                    <p>果皮、菜葉、剩餘食物等。</p>
-                </div>
-
-                <div class="category-card">
-                    <div class="category-icon">🗑️</div>
-                    <h3>一般垃圾</h3>
-                    <p>無法回收的一般廢棄物。</p>
-                </div>
-
-                <div class="category-card">
-                    <div class="category-icon">⚠️</div>
-                    <h3>特殊垃圾</h3>
-                    <p>電池、燈管等特殊廢棄物。</p>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Quiz -->
-        <section id="quiz" class="section quiz-section">
-            <div class="section-title">
-                <p>ENVIRONMENTAL QUIZ</p>
-                <h2>🧠 環保知識測驗</h2>
-                <p>測試你的垃圾分類知識，看看你有多了解環保！</p>
-            </div>
-
-            <div class="quiz-container">
-                <div id="quizQuestion">
-                    <h3>準備好挑戰環保知識了嗎？</h3>
-                    <p>透過小測驗，學習更多垃圾分類知識。</p>
-                </div>
-
-                <div id="quizOptions"></div>
-
-                <div id="quizResult"></div>
-
-                <button id="startQuizBtn" type="button">
-                    開始測驗
-                </button>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <h3>♻ Recycle Guide</h3>
-        <p>小小的回收行動，創造大大的改變。</p>
-        <p>© 2026 Recycle Guide. All Rights Reserved.</p>
-    </footer>
-
-</body>
-</html>
+  </div>
+</section>
