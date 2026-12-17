@@ -490,3 +490,52 @@ body {
     color: #596044;
     margin-top: auto;
 }
+/* Logo chuyển động lên xuống */
+.hero-logo img {
+    animation: floating 3s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Hoa và cây đung đưa */
+.decoration img {
+    transform-origin: bottom center;
+    animation: sway 3s ease-in-out infinite;
+}
+
+@keyframes sway {
+    0%, 100% {
+        transform: rotate(-5deg);
+    }
+    50% {
+        transform: rotate(5deg);
+    }
+}
+/* ===== LOGO BOUNCE ANIMATION ===== */
+
+.animated-logo {
+    display: block;
+    width: 65%;
+    max-width: 650px;
+    height: auto;
+    margin: 0 auto;
+
+    animation: logoBounce 2.5s ease-in-out infinite;
+}
+
+@keyframes logoBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
