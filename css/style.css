@@ -15,7 +15,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 2px dashed #CCD5AE;
+    border-bottom: none;
 }
 
 .nav-logo {
@@ -215,12 +215,14 @@
 
 /* 頁尾 */
 .cute-footer {
-    border-top: 2px dashed #CCD5AE;
+    width: 100%;
+    border-top: none;
     text-align: center;
     padding: 25px 0;
     color: #7A805F;
     font-size: 13px;
     line-height: 1.8;
+    margin-top: 50px;
 }
 
 /* 手機版 */
@@ -281,10 +283,9 @@
 }
 
 body {
-  margin: 0;
-  font-family: "Noto Sans TC", sans-serif;
-  background-color: var(--cream);
-  color: #4F563D;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* ===== 垃圾分類區域 ===== */
@@ -538,4 +539,26 @@ body {
     50% {
         transform: translateY(-18px);
     }
+}
+html, body {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+.cute-footer {
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    color: #7A805F;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 50px;
 }
