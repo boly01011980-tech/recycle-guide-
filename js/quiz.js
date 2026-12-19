@@ -571,11 +571,24 @@ function hasQuizDom() {
   );
 }
 
-function getLocalizedText(item, field, lang) {
-  if (lang === "en" && item[`${field}_en`]) return item[`${field}_en`];
-  if (lang === "vi" && item[`${field}_vi`]) return item[`${field}_vi`];
-  return item[field];
+
+function normalizeText(text) {
+  if (typeof text !== "string") return text;
+  return text.normalize("NFC");
 }
+
+function getLocalizedText(item, field, lang) {
+  if (lang === "en" && item[`${field}_en`]) {
+    return normalizeText(item[`${field}_en`]);
+  }
+
+  if (lang === "vi" && item[`${field}_vi`]) {
+    return normalizeText(item[`${field}_vi`]);
+  }
+
+  return normalizeText(item[field]);
+}
+
 
 function getRandomQuestions(allQuestions, count = 10) {
   const copy = [...allQuestions];
@@ -620,8 +633,8 @@ function showQuestion() {
     btn.innerHTML = `
       <span class="choice-left">
         <span class="choice-letter">${letters[idx]}</span>
-        <span>${optText}</span>
-      </span>
+      <span>${normalizeText(optText)}</span>      
+
       <span class="status-tag"></span>
     `;
     btn.addEventListener("click", () => selectOption(idx, btn));
@@ -656,7 +669,10 @@ function selectOption(selectedIndex, clickedBtn) {
     }
   }
 
-  feedbackBoxEl.innerHTML = `<strong>${ui.explanationPrefix}</strong>${getLocalizedText(item, "explanation", lang)}`;
+  feedbackBoxEl.innerHTML = `
+  <strong>${normalizeText(ui.explanationPrefix)}</strong>
+  ${getLocalizedText(item, "explanation", lang)}
+`;
   feedbackBoxEl.style.display = "block";
 
   nextBtnEl.textContent =
@@ -707,14 +723,17 @@ function showResult() {
 }
 
 function applyQuizPageI18n() {
-  const ui = QUIZ_UI[getQuizLang()];
+  const lang = getQuizLang();
+  const ui = QUIZ_UI[lang];
+  document.documentElement.lang = lang;
   document.querySelectorAll("[data-quiz-i18n]").forEach((el) => {
     const key = el.getAttribute("data-quiz-i18n");
-    if (ui && ui[key]) {
+    if (typeof ui[key] === "string") {
       el.textContent = ui[key];
     }
   });
 }
+
 
 window.addEventListener("languageChanged", () => {
   applyQuizPageI18n();

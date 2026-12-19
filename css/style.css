@@ -505,19 +505,53 @@ main {
     line-height: 1.8;
     margin-top: 50px;
 }
-/* ===== 語言切換按鈕等寬 ===== */
+/* ===== 語言切換按鈕 ===== */
 .lang-switcher {
     display: inline-flex;
-    gap: 8px;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    background: #FFFFFF;
+    border: 2px solid #CCD5AE;
+    border-radius: 999px;
 }
 
 .lang-switcher button,
 .lang-switcher .lang-btn {
-    width: 42px;
-    height: 22px;
+    min-width: 44px;
+    height: 30px;
+    padding: 0 12px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     white-space: nowrap;
     box-sizing: border-box;
+    border: none;
+    border-radius: 999px;
+    background: transparent;
+    color: #68764C;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+
+.lang-switcher button:hover,
+.lang-switcher .lang-btn:hover {
+    background: #E9EDCA;
+}
+
+.lang-switcher button:active,
+.lang-switcher .lang-btn:active {
+    transform: scale(0.95);
+}
+
+/* Nút ngôn ngữ đang chọn */
+.lang-switcher button.active,
+.lang-switcher .lang-btn.active,
+.lang-switcher button.is-active,
+.lang-switcher .lang-btn.is-active {
+    background: #949F6E;
+    color: #FDFAE0;
 }
