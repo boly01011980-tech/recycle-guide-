@@ -433,64 +433,7 @@ body {
     box-sizing: border-box;
     margin-top: 8px;
 }
-/* ===== 垃圾分類小教室 ===== */
 
-.cute-card.green-card {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-
-    background: #CCD5AE;
-    border: 2px solid #BEC9A1;
-    border-radius: 55px;
-
-    padding: 65px 55px;
-    min-height: 420px;
-
-    color: #596044;
-    text-decoration: none;
-    box-sizing: border-box;
-    transition: 0.3s ease;
-}
-
-.cute-card.green-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 25px rgba(89, 96, 68, 0.12);
-}
-
-.cute-card.green-card .cute-card-icon {
-    font-size: 55px;
-    margin-bottom: 55px;
-}
-
-.cute-card.green-card .cute-card-number {
-    position: absolute;
-    top: 55px;
-    right: 55px;
-    font-size: 22px;
-    font-weight: bold;
-    color: #78845A;
-}
-
-.cute-card.green-card h3 {
-    font-size: 34px;
-    margin: 0 0 45px;
-    color: #596044;
-}
-
-.cute-card.green-card p {
-    font-size: 23px;
-    margin: 0 0 80px;
-    line-height: 1.7;
-}
-
-.cute-card.green-card .cute-card-link {
-    font-size: 23px;
-    font-weight: bold;
-    color: #596044;
-    margin-top: auto;
-}
 /* Logo chuyển động lên xuống */
 .hero-logo img {
     animation: floating 3s ease-in-out infinite;
@@ -561,4 +504,20 @@ main {
     font-size: 13px;
     line-height: 1.8;
     margin-top: 50px;
+}
+/* ===== 語言切換按鈕等寬 ===== */
+.lang-switcher {
+    display: inline-flex;
+    gap: 8px;
+}
+
+.lang-switcher button,
+.lang-switcher .lang-btn {
+    width: 42px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    box-sizing: border-box;
 }

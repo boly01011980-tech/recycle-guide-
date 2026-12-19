@@ -1,16 +1,46 @@
 const translations = {
     "zh-Hant": {
-        page_title: "智慧回收指南 | Recycle Guide",
+        page_title: "Re:EARTH 環保回收指南",
+        nav_logo: "🌍 Re:EARTH",
+        nav_classification: "分類指南",
+        nav_search: "智慧搜尋",
+        nav_quiz: "小測驗",
+
+        earth_welcome: "WELCOME TO RE:EARTH!",
+        earth_greeting: "哈囉！地球小夥伴 🌏<br>今天也一起愛地球吧！",
+        earth_intro: "垃圾分類其實一點也不難！<br>跟著我們一起探索回收的小知識，<br>讓每個小行動都成為地球的大幫手。",
+        earth_start_btn: "出發探索！→",
+
+        explore_eyebrow: "LET'S EXPLORE!",
+        explore_title: "今天想去哪裡玩呢？",
+        explore_desc: "選一個喜歡的地方，開始你的環保冒險！",
+
+        card_cls_title: "垃圾分類小教室",
+        card_cls_desc: "認識一般垃圾、資源回收和廚餘。",
+        card_cls_link: "進去看看 →",
+
+        card_search_title: "回收尋寶屋",
+        card_search_desc: "找找看手上的物品應該怎麼分類。",
+        card_search_link: "開始尋寶 →",
+
+        card_quiz_title: "環保知識挑戰站",
+        card_quiz_desc: "回答有趣的小問題，成為分類小達人！",
+        card_quiz_link: "接受挑戰 →",
+
         site_title: "♻️ 智慧回收指南",
         site_subtitle: "讓垃圾分類變得簡單!",
         search_heading: "你想丟什麼垃圾?",
-        search_placeholder: "輸入物品名稱，例如:寶特瓶",
-        search_btn: "搜尋",
+        search_title: "🔍 回收尋寶屋",
+        search_desc: "輸入物品名稱，讓 Gemini AI 幫你找到正確的分類方式！",
+        search_placeholder: "例如：寶特瓶、紙杯、電池...",
+        search_btn: "開始搜尋 ✨",
         results_heading: "回收分類結果",
         results_default: "請輸入物品名稱開始搜尋。",
+
         quiz_heading: "垃圾分類小測驗",
         quiz_desc: "準備好測驗你的回收知識了嗎?",
         quiz_btn: "開始測驗",
+
         cls_title: "垃圾分類指南",
         cls_desc: "讓垃圾找到對的家，從日常的小習慣開始。一起認識分類，讓資源能夠循環再利用。",
         more_hint: "點擊查看 ↓",
@@ -48,20 +78,52 @@ const translations = {
         food_item_3: "茶葉渣、咖啡渣",
         food_item_4: "食物殘渣",
         tip_food_title: "處理小提醒",
-        tip_food_desc: "先瀝乾水分，並依照所在地規定投入指定廚餘回收桶。"
+        tip_food_desc: "先瀝乾水分，並依照所在地規定投入指定廚餘回收桶。",
+
+        footer_tagline: "Small actions, Greener Earth."
     },
     "en": {
-        page_title: "Smart Recycling Guide | Recycle Guide",
+        page_title: "Re:EARTH | Smart Recycling Guide",
+        nav_logo: "🌍 Re:EARTH",
+        nav_classification: "Guide",
+        nav_search: "Smart Search",
+        nav_quiz: "Quiz",
+
+        earth_welcome: "WELCOME TO RE:EARTH!",
+        earth_greeting: "Hello, Earth Friends 🌏<br>Let's care for the planet today!",
+        earth_intro: "Sorting waste isn't hard at all!<br>Explore recycling tips with us,<br>and turn every small action into big help for Earth.",
+        earth_start_btn: "Start Exploring! →",
+
+        explore_eyebrow: "LET'S EXPLORE!",
+        explore_title: "Where do you want to go today?",
+        explore_desc: "Pick a spot and start your eco adventure!",
+
+        card_cls_title: "Waste Sorting Guide",
+        card_cls_desc: "Learn about general waste, recyclables, and food scraps.",
+        card_cls_link: "Explore →",
+
+        card_search_title: "Recycle Finder",
+        card_search_desc: "Check how to sort the items in your hand.",
+        card_search_link: "Start Search →",
+
+        card_quiz_title: "Eco Quiz Station",
+        card_quiz_desc: "Answer fun questions and become a sorting pro!",
+        card_quiz_link: "Take Quiz →",
+
         site_title: "♻️ Smart Recycling Guide",
         site_subtitle: "Making waste sorting simple!",
         search_heading: "What waste do you want to throw away?",
-        search_placeholder: "Enter the item name, e.g., PET bottle",
-        search_btn: "Search",
+        search_title: "🔍 Recycle Finder",
+        search_desc: "Enter an item name and let Gemini AI find the right sorting method!",
+        search_placeholder: "e.g., PET bottle, paper cup, battery...",
+        search_btn: "Search ✨",
         results_heading: "Recycling Results",
         results_default: "Please enter an item name to start searching.",
+
         quiz_heading: "Waste Sorting Quiz",
         quiz_desc: "Ready to test your recycling knowledge?",
         quiz_btn: "Start Quiz",
+
         cls_title: "Waste Sorting Guide",
         cls_desc: "Help waste find its right place, starting with small daily habits. Learn how to sort so resources can be reused.",
         more_hint: "Click to view ↓",
@@ -99,20 +161,52 @@ const translations = {
         food_item_3: "Tea leaves, coffee grounds",
         food_item_4: "Food scraps",
         tip_food_title: "Handling Tip",
-        tip_food_desc: "Drain excess liquid first and place in designated food waste bins per local rules."
+        tip_food_desc: "Drain excess liquid first and place in designated food waste bins per local rules.",
+
+        footer_tagline: "Small actions, Greener Earth."
     },
     "vi": {
-        page_title: "Hướng Dẫn Phân Loại Rác Thông Minh | Recycle Guide",
+        page_title: "Re:EARTH | Hướng Dẫn Phân Loại Rác",
+        nav_logo: "🌍 Re:EARTH",
+        nav_classification: "Hướng dẫn",
+        nav_search: "Tìm kiếm AI",
+        nav_quiz: "Đố vui",
+
+        earth_welcome: "WELCOME TO RE:EARTH!",
+        earth_greeting: "Xin chào bạn nhỏ Trái Đất 🌏<br>Hôm nay cùng bảo vệ hành tinh nhé!",
+        earth_intro: "Phân loại rác không hề khó!<br>Khám phá mẹo tái chế cùng chúng mình,<br>để mỗi việc nhỏ đều giúp ích cho Trái Đất.",
+        earth_start_btn: "Khám phá ngay! →",
+
+        explore_eyebrow: "LET'S EXPLORE!",
+        explore_title: "Hôm nay bạn muốn đi đâu?",
+        explore_desc: "Chọn một nơi yêu thích và bắt đầu hành trình xanh!",
+
+        card_cls_title: "Lớp học phân loại rác",
+        card_cls_desc: "Nhận biết rác thường, rác tái chế và rác thực phẩm.",
+        card_cls_link: "Xem ngay →",
+
+        card_search_title: "Kho báu tái chế",
+        card_search_desc: "Kiểm tra cách phân loại món đồ trên tay bạn.",
+        card_search_link: "Bắt đầu tìm →",
+
+        card_quiz_title: "Thử thách kiến thức xanh",
+        card_quiz_desc: "Trả lời câu hỏi thú vị và trở thành cao thủ phân loại!",
+        card_quiz_link: "Nhận thử thách →",
+
         site_title: "♻️ Hướng Dẫn Phân Loại Rác Thông Minh",
         site_subtitle: "Giúp việc phân loại rác trở nên đơn giản!",
         search_heading: "Bạn muốn vứt loại rác nào?",
-        search_placeholder: "Nhập tên vật phẩm, ví dụ: Chai nhựa PET",
-        search_btn: "Tìm kiếm",
+        search_title: "🔍 Kho báu tái chế",
+        search_desc: "Nhập tên vật phẩm để Gemini AI gợi ý cách phân loại đúng!",
+        search_placeholder: "Ví dụ: chai nhựa, ly giấy, pin...",
+        search_btn: "Tìm kiếm ✨",
         results_heading: "Kết Quả Phân Loại Tái Chế",
         results_default: "Vui lòng nhập tên vật phẩm để bắt đầu tìm kiếm.",
+
         quiz_heading: "Trò Chơi Trắc Nghiệm Phân Loại Rác",
         quiz_desc: "Bạn đã sẵn sàng kiểm tra kiến thức tái chế của mình chưa?",
         quiz_btn: "Bắt đầu trắc nghiệm",
+
         cls_title: "Hướng Dẫn Phân Loại Rác",
         cls_desc: "Giúp rác tìm đúng nơi xử lý từ những thói quen nhỏ hằng ngày. Cùng phân loại để tài nguyên được tái sử dụng.",
         more_hint: "Nhấn để xem ↓",
@@ -150,7 +244,9 @@ const translations = {
         food_item_3: "Bã trà, bã cà phê",
         food_item_4: "Cặn thức ăn",
         tip_food_title: "Lưu Ý Xử Lý",
-        tip_food_desc: "Để ráo nước trước và bỏ vào thùng rác thực phẩm theo quy định địa phương."
+        tip_food_desc: "Để ráo nước trước và bỏ vào thùng rác thực phẩm theo quy định địa phương.",
+
+        footer_tagline: "Small actions, Greener Earth."
     }
 };
 
@@ -158,21 +254,30 @@ window.currentLanguage = "zh-Hant";
 
 function applyLanguage(lang) {
     const dict = translations[lang] || translations["zh-Hant"];
+    window.currentLanguage = lang;
     window.currentLang = lang;
 
-    if(dict.page_title){
+    if (dict.page_title) {
         document.title = dict.page_title;
     }
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
         const key = el.getAttribute("data-i18n");
-        if(dict[key] !== undefined) {
+        if (dict[key] !== undefined) {
             el.textContent = dict[key];
         }
     });
+
+    document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-html");
+        if (dict[key] !== undefined) {
+            el.innerHTML = dict[key];
+        }
+    });
+
     document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
         const key = el.getAttribute("data-i18n-placeholder");
-        if(dict[key] !== undefined) {
+        if (dict[key] !== undefined) {
             el.setAttribute("placeholder", dict[key]);
         }
     });
@@ -183,6 +288,7 @@ function applyLanguage(lang) {
     });
 
     localStorage.setItem("selectedLang", lang);
+    window.dispatchEvent(new CustomEvent("languageChanged",{detail:{lang}}));
 }
 
 window.applyLanguage = applyLanguage;

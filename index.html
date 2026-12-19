@@ -22,12 +22,12 @@
     <section class="landing-page" id="home">
 
         <nav class="landing-nav">
-            <a href="#home" class="nav-logo">☁ Re:EARTH</a>
+            <a href="#home" class="nav-logo" data-i18n="nav_logo">☁ Re:EARTH</a>
 
         <div class="nav-links">
-            <a href="#classification">分類指南</a>
-            <a href="#search-section">智慧搜尋</a>
-            <a href="#quiz">小測驗</a>
+            <a href="#classification" data-i18n="nav_classification">分類指南</a>
+            <a href="#openSearch" data-i18n="nav_search">智慧搜尋</a>
+            <a href="quiz.html" data-i18n="nav_quiz">小測驗</a>
         </div>
         <div class="lang-switcher">
         <button type="button" class="lang-btn" data-lang="zh-Hant">中文</button>
@@ -41,14 +41,14 @@
             <span class="doodle cloud">☁</span>
             <span class="doodle leaf">🌿</span>
 
-            <p class="cute-subtitle">WELCOME TO RE:EARTH!</p>
+            <p class="cute-subtitle" data-i18n="earth_welcome">WELCOME TO RE:EARTH!</p>
 
-            <h1>
+            <h1 data-i18n-html="earth_greeting">
                 哈囉！地球小夥伴 🌎<br>
                 今天也一起愛地球吧！
             </h1>
 
-            <p class="cute-description">
+            <p class="cute-description" data-i18n-html="earth_intro">
                 垃圾分類其實一點也不難！<br>
                 跟著我們一起探索回收的小知識，
                 讓每個小行動都成為地球的大幫手。
@@ -60,7 +60,7 @@
      class="animated-logo">
 
 
-            <a href="#classification" class="cute-button">
+            <a href="#classification" class="cute-button" data-i18n="earth_start_btn">
                 出發探索！ →
             </a>
 
@@ -71,9 +71,9 @@
         </div>
 
         <div class="cute-section-title">
-            <p>LET'S EXPLORE!</p>
-            <h2>今天想去哪裡玩呢？</h2>
-            <span>選一個喜歡的地方，開始你的環保冒險！</span>
+            <p data-i18n="explore_eyebrow">LET'S EXPLORE!</p>
+            <h2 data-i18n="explore_title">今天想去哪裡玩呢？</h2>
+            <span data-i18n="explore_desc">選一個喜歡的地方，開始你的環保冒險！</span>
         </div>
 
         <div class="cute-features">
@@ -81,30 +81,30 @@
             <a href="#classification" class="cute-card green-card">
                 <span class="cute-card-icon">🗑️</span>
                 <span class="cute-card-number">01</span>
-                <h3>垃圾分類小教室</h3>
-                <p>認識一般垃圾、資源回收和廚餘。</p>
-                <span class="cute-card-link">進去看看 →</span>
+                <h3 data-i18n="card_cls_title">垃圾分類小教室</h3>
+                <p data-i18n="card_cls_desc">認識一般垃圾、資源回收和廚餘。</p>
+                <span class="cute-card-link" data-i18n="card_cls_link">進去看看 →</span>
             </a>
 
             <div class="cute-card yellow-card" id="openSearch">
     <span class="cute-card-icon">🔎</span>
     <span class="cute-card-number">02</span>
 
-    <h3>回收尋寶屋</h3>
-    <p>找找看手上的物品應該怎麼分類。</p>
+    <h3 data-i18n="card_search_title">回收尋寶屋</h3>
+    <p data-i18n="card_search_desc">找找看手上的物品應該怎麼分類。</p>
 
-    <button type="button" class="cute-card-link" id="toggleSearch">
+    <button type="button" class="cute-card-link" id="toggleSearch" data-i18n="card_search_link">
         開始尋寶 →
     </button>
 
     <div id="miniSearch" hidden>
         <input
             type="text"
-            id="searchInput"
+            id="searchInput" data-i18n-placeholder="search_placeholder"
             placeholder="例如：寶特瓶、紙杯、電池..."
         >
 
-        <button type="button" id="searchBtn">
+        <button type="button" id="searchBtn" data-i18n="search_btn">
             開始搜尋 ✨
         </button>
 
@@ -114,9 +114,9 @@
             <a href="quiz.html" class="cute-card pink-card">
                 <span class="cute-card-icon">🎮</span>
                 <span class="cute-card-number">03</span>
-                <h3>環保知識挑戰站</h3>
-                <p>回答有趣的小問題，成為分類小達人！</p>
-                <span class="cute-card-link">接受挑戰 →</span>
+                <h3 data-i18n="card_quiz_title">環保知識挑戰站</h3>
+                <p data-i18n="card_quiz_desc">回答有趣的小問題，成為分類小達人！</p>
+                <span class="cute-card-link" data-i18n="card_quiz_link">接受挑戰 →</span>
             </a>
 
         </div>
@@ -225,7 +225,7 @@
 
       <div class="category-content">
         <h3 data-i18n="what_is_food_waste">什麼是廚餘？</h3>
-        <p data-i18n="what_is_food_waste_desc">烹調或飲食過程中產生的食物及其殘渣。</p>
+        <p data-i18n="what_is_food_desc">烹調或飲食過程中產生的食物及其殘渣。</p>
 
         <h3 data-i18n="common_items_title">常見物品</h3>
         <ul>
@@ -247,9 +247,9 @@
 <!-- ==================== 智慧搜尋 ==================== -->
 <section class="smart-search" id="search-section">
 
-    <h1>🔎 回收尋寶屋</h1>
+    <h1 data-i18n="search_title">🔎 回收尋寶屋</h1>
 
-    <p>輸入物品名稱，讓 Gemini AI 幫你找到正確的分類方式！</p>
+    <p data-i18n="search_desc">輸入物品名稱，讓 Gemini AI 幫你找到正確的分類方式！</p>
 
     <div class="search-box">
         <input
@@ -278,10 +278,24 @@
    <script type="module" src="js/search.js"></script>
     <script src="js/quiz.js"></script>
     <script src="js/language.js"></script>
+    <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const navSearchLink = document.querySelector('a[href="#openSearch"]');
+    const miniSearch = document.getElementById("miniSearch");
+    const searchInput = document.getElementById("searchInput");
+
+    if (navSearchLink && miniSearch) {
+      navSearchLink.addEventListener("click", () => {
+        miniSearch.hidden = false;
+        setTimeout(() => searchInput?.focus(), 100);
+      });
+    }
+  });
+</script>
 <!-- FOOTER: LUÔN ĐẶT CUỐI CÙNG -->
     <footer class="cute-footer">
         🌼 Re:EARTH © 2026 🌼
-        <p>Small actions, Greener Earth.</p>
+        <p data-i18n="footer_tagline">Small actions, Greener Earth.</p>
     </footer>
 </body>
 </html>
